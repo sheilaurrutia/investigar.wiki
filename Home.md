@@ -1,0 +1,3 @@
+
+QUIMICA
+[PRACTICA DE ENLACES QUIMICOS](https://youtu.be/BOSzL57jh3w)**__**
